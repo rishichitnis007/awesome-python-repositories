@@ -1,2 +1,3 @@
-# awesome-python-repositories
-A curated list of useful tools for Python
+# Awesome Python Repos
+
+A curated list of useful tools for and using Python
